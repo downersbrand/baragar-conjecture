@@ -35,7 +35,7 @@ What remains as hypotheses are computational records:
 
 - Proved in Lean **without any input**: all primes $p\le393$ and all primes $p\ge10^{300}$.
 - Input (1) is used for the whole range $393<p<5\cdot10^{158}$. The 756 values were computed exactly outside Lean (GPU and CPU modular computation with Chinese remaindering) and checked by an independent checker (§4.4), but have not been matched inside Lean.
-- For the latest form, the interval certificate in the exact form specified in App. C.2 has **not** been produced yet. The stored interval computations in [upper-analytic](upper-analytic/README.md) evaluate the envelope $J_*$ of the original derivation, which is not assumed to equal the Lean envelope $J_{\mathrm L}$.
+- For the latest form, the clipping of exponents at 65 in $J_{\mathrm L}$ and the budget 7193 are deliberate slack in the Lean formulation. The stored interval computation in [upper-analytic](upper-analytic/README.md) computes, cell by cell, exactly the data that Lean's cell certificate requires (`Cell.Valid`, `Cell.MaxBound`), and Lean proves that such cells bound $J_{\mathrm L}$ from above. As a computer-assisted result it gives $\int_0^{6400}J_{\mathrm L}\le7141.25$. The cell data have **not** yet been exported in a form Lean can read and checked by the kernel, so this input is still a hypothesis of the Lean theorem.
 - The formal verification of the whole proof is therefore **not complete**.
 
 ## Repository layout
@@ -45,7 +45,7 @@ What remains as hypotheses are computational records:
 | [manuscript](manuscript/) | Manuscripts (JA/EN, Markdown and PDF), `md2tex.py`, Lean evidence for App. C.2 |
 | [review-materials](review-materials/) | Selected reports, Lean declarations and checkers for direct reading |
 | [archives](archives/) | `core-reports.zip`, `verification-sources.zip`, and the Lean sources split into seven parts (`python archives/reassemble_lean.py` rebuilds `lean-source.zip` and checks its SHA-256) |
-| [upper-analytic](upper-analytic/README.md) | Interval-arithmetic code and stored results for App. A.7 |
+| [upper-analytic](upper-analytic/README.md) | Interval-arithmetic code and stored results for App. A.7, with an independent check against the Lean envelope |
 | [reproduce](reproduce/README.md) | CPU-only replay with the Python standard library (small primes, cover, 19 small types) |
 | [gpu](gpu/README.md) | GPU/CRT pipeline for the determinant certificates |
 | [proof-audit](proof-audit/README.md) | Auxiliary Lean file for the sign-change argument of §7.1 |
@@ -76,7 +76,7 @@ Files inside the ZIP archives follow the same rule according to their type. Plea
 - 使う公理は `propext`、`Classical.choice`、`Quot.sound` だけです。文献の定理は仮定に残っていません（Tang の補題2.2・命題2.3・命題3.2の式 (4) は、$p\ge5\cdot10^{158}$ に限って別証で証明済み）。
 - 残る仮定は計算記録だけです。論文 §10 の形では、①156型・756本の符号付き行列式の値、②極大約数の上界、③約数の上界の三つです。最新の形 `relaxed_cells` では、①と「$\int_0^{6400}J_{\mathrm L}\le7193$ の区間証明書」の二つです。
 - 入力なしで証明できているのは $p\le393$ と $p\ge10^{300}$ だけです。①は $393<p<5\cdot10^{158}$ の全体で使います。
-- ①の値は Lean の外で厳密に計算し、独立な検査器で確認していますが、Lean の中ではまだ照合していません。区間証明書は、付録 C.2 の仕様どおりのものがまだできていません。したがって、証明全体の形式検証は完了していません。
+- ①の値は Lean の外で厳密に計算し、独立な検査器で確認していますが、Lean の中ではまだ照合していません。区間証明書については、保存済みの区間計算がセルごとに Lean の形式どおりの量を求めていて、計算機援用の意味では $\int_0^{6400}J_{\mathrm L}\le7141.25$ が得られています（予算 7193 と指数の切り詰めは Lean 側で取った余裕です）。ただし、そのデータを Lean が読める形で書き出して照合する作業はまだです。したがって、証明全体の形式検証は完了していません。
 
 **含めていないもの**：G6 追補の大容量の証明書データの全体、第三者の資料（Tang の原稿の本文と、同氏のリポジトリのファイル）、ビルドキャッシュ。査読の手引きは [REVIEW_JA.md](REVIEW_JA.md) にあります。
 
