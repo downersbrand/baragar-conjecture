@@ -57,6 +57,15 @@ What remains as hypotheses are computational records:
 - Third-party material. Q. Tang, *Explicit connectivity bounds for Markoff graphs* (aiXiv:2611.00017v6) and the files of its public repository are cited but not redistributed here.
 - Build caches and external dependencies (mathlib is pinned in `lake-manifest.json`).
 
+## License
+
+Copyright 2026 Kokoromil.
+
+- **Code** (Lean sources, Python and shell scripts, build files): [Apache License 2.0](LICENSE).
+- **Everything else** (manuscripts, PDFs, reports, certificates and other data): [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Files inside the ZIP archives follow the same rule according to their type. Please cite the manuscript when you reuse the results.
+
 ---
 
 ## 日本語
@@ -70,3 +79,5 @@ What remains as hypotheses are computational records:
 - ①の値は Lean の外で厳密に計算し、独立な検査器で確認していますが、Lean の中ではまだ照合していません。区間証明書は、付録 C.2 の仕様どおりのものがまだできていません。したがって、証明全体の形式検証は完了していません。
 
 **含めていないもの**：G6 追補の大容量の証明書データの全体、第三者の資料（Tang の原稿の本文と、同氏のリポジトリのファイル）、ビルドキャッシュ。査読の手引きは [REVIEW_JA.md](REVIEW_JA.md) にあります。
+
+**ライセンス**：プログラム（Lean・Python・スクリプト・ビルド用ファイル）は [Apache License 2.0](LICENSE)、それ以外（論文・PDF・報告書・証明書などのデータ）は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。ZIP 内のファイルも種類に応じて同じ扱いです。著作権者は Kokoromil です。
