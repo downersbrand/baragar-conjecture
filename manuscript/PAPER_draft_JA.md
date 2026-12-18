@@ -1206,19 +1206,6 @@ $\mathsf B^{250000}<10^{39736891}<(\mathsf B+1)^{250000}$ を整数で確かめ�
 
 4個の素数の素数性証明と、間の整数それぞれの合成数証人は、封印した資料に収めてある。この表を作る際に、4個が確率的素数判定に通ること、間の整数に判定を通るものが一つもないことを、別のライブラリ（GMP）で計算し直した。
 
-
----
-
-<!-- 編集用メモ（公開版では削除）
-出典：
-- 全体の接合：E:\claudecode\research_outputs\baragar_global_join_20261119\GLOBAL_JOIN_JA.txt と lane1〜lane6 の報告
-- 輸送定理：baragar_g6_20261118\evidence\theory\TC\TRANSPORT_THEOREM_TC_JA.txt、POINT_TRANSPORT_TCP_JA.txt
-- D2：evidence\theory\D2\ROOT_COMPLEMENT_THEOREM_D2_JA.txt
-- 中間域：baragar_g6_20261118\G6_REPORT_JA.md、baragar_g6_235_20261118
-- 上側：baragar_global_join_20261119\UPPER_BRIDGE_JA.txt、lane3_analytic\REPORT_JA.md
-- Lean：baragar_lean_20261119\UNIVERSAL_RESEARCH_JA.txt
--->
-
 ## 付録 C　上側の独立な Lean 証明
 
 ### C.1　主成分・標数条件・質量評価

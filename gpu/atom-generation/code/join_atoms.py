@@ -17,7 +17,7 @@ import numpy as np
 from assemble import SEAL, encode
 from upper.upper_character import upper_rows
 
-OUT = Path("E:/claudecode/research_outputs/baragar_g6_235_20261118")
+OUT = Path(os.environ.get("BARAGAR_G6_WORK", "baragar_g6_235_20261118"))
 
 
 @cache

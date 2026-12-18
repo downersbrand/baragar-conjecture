@@ -1,4 +1,4 @@
-# Baragar G6: GPU/CRT replay (private review)
+# Baragar G6: GPU/CRT replay
 
 This is the original fused INT8 Tensor Core matrix implementation, with explicit-path replay entry points and a compact fixture. It is **not** the CPU-only review program under [reproduce](../reproduce/), and is **not** a full rerun of the 235 cases. The frozen implementation in `production/` is the byte-for-byte source snapshot rooted at SHA-256 `76099390348d5c8839f5246bbd1df78a3d0187784db5b15bf49c930bc5420d3c`; its original manifest is included.
 
@@ -48,6 +48,12 @@ Use `--matrices path/to/matrices` instead of `--atoms` for a matrix-input test. 
 | `minus_U151_K604` (sealed atom input) | 750 × 602 | 27,121 | 5 | 0 |
 
 [Machine-readable results](TEST_RESULTS.json). K604 was a full per-case CRT run with four already-sealed BTCA2 input levels; it was not a fresh generation of those four levels.
+
+## Folder paths / フォルダの指定
+
+On 2026-12-18 the default folders in `atom-generation/code/assemble.py`, `join_atoms.py` and `low_tape.py` were changed from absolute paths on the original machine to the environment variables `BARAGAR_G6_SEAL` (sealed parent archive, default `baragar_g6_20261118`) and `BARAGAR_G6_WORK` (work folder, default `baragar_g6_235_20261118`). Nothing else in these files was changed, and `generate_atoms.py` sets both folders from its own arguments. `production/run.py` is left byte-for-byte unchanged because its SHA-256 is pinned in `production/SOURCE_MANIFEST.json` and in the measured results; its built-in default folder is only a fallback, and `gpu_replay.py full` always passes `--seal` and the input folder (`--atoms` or `--matrices`) explicitly.
+
+原子生成の3本は、元の計算機の絶対パスを環境変数 `BARAGAR_G6_SEAL`・`BARAGAR_G6_WORK` に置き換えました（それ以外は無変更）。`production/run.py` は SHA-256 が記録された保存版なので変更していません。使うときは `--seal` などでフォルダを指定します。
 
 ## Scope / 主張の範囲
 

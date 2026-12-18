@@ -12,8 +12,8 @@ import numpy as np
 import torch
 from lower.pair_gpu import PairPlan, level_bound, primes_for
 
-SEAL = Path("E:/claudecode/research_outputs/baragar_g6_20261118")
-OUT = Path("E:/claudecode/research_outputs/baragar_g6_235_20261118")
+SEAL = Path(os.environ.get("BARAGAR_G6_SEAL", "baragar_g6_20261118"))
+OUT = Path(os.environ.get("BARAGAR_G6_WORK", "baragar_g6_235_20261118"))
 
 
 def specification():

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from flint import fmpz_poly
 
-SEAL = Path("E:/claudecode/research_outputs/baragar_g6_20261118")
+SEAL = Path(os.environ.get("BARAGAR_G6_SEAL", "baragar_g6_20261118"))
 MAGIC = b"BTCM2\0\0\0"
 
 
