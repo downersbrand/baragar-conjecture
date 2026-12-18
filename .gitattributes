@@ -1,0 +1,2 @@
+# Keep the stored scripts byte-identical: their SHA-256 values are recorded in the certificates.
+upper-analytic/** -text

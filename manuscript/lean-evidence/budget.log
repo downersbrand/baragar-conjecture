@@ -1,0 +1,17 @@
+Baragar.Independent.relaxed_upper {p : ℕ} [Fact (Nat.Prime p)] (hp : Baragar.Stage1.p₀ ≤ p)
+  (u : Baragar.Stage1.Divisor.Mode.maximal.area ≤ 7193) : Baragar.ConnectedAt p
+Baragar.Independent.relaxed_all (signed : Baragar.Stage1.Signed) (u : Baragar.Stage1.Divisor.Mode.maximal.area ≤ 7193)
+  (p : ℕ) : Nat.Prime p → Baragar.ClassicalConnectedAt p
+Baragar.Independent.relaxed_cells (signed : Baragar.Stage1.Signed) (u : Baragar.Stage1.Divisor.Mode.maximal.Cells 7193)
+  (p : ℕ) : Nat.Prime p → Baragar.ClassicalConnectedAt p
+'Baragar.Independent.relaxed_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+Baragar.Independent.five_intervals (signed : Baragar.Stage1.Signed) (a b c d : ℝ)
+  (h0 : ∫ (w : ℝ) in 0..a, Baragar.Stage1.Divisor.Mode.maximal.envelope w ≤ 6790)
+  (h1 : ∫ (w : ℝ) in a..b, Baragar.Stage1.Divisor.Mode.maximal.envelope w ≤ 5)
+  (h2 : ∫ (w : ℝ) in b..c, Baragar.Stage1.Divisor.Mode.maximal.envelope w ≤ 61)
+  (h3 : ∫ (w : ℝ) in c..d, Baragar.Stage1.Divisor.Mode.maximal.envelope w ≤ 279)
+  (h4 : ∫ (w : ℝ) in d..6400, Baragar.Stage1.Divisor.Mode.maximal.envelope w ≤ 9) (p : ℕ) :
+  Nat.Prime p → Baragar.ClassicalConnectedAt p
+'Baragar.Independent.five_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baragar.Independent.relaxed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baragar.Independent.relaxed_all' depends on axioms: [propext, Classical.choice, Quot.sound]

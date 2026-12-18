@@ -1,0 +1,64 @@
+{
+  "claim": "D_x(p-1)+D_x(p+1) <= K_D x^b (p+1)^zeta",
+  "domain": "All odd integers p >= 3 and all real x > 0",
+  "method": "Gaussian half-line, full Euler product, disjoint odd supports",
+  "b": "777/10000",
+  "zeta": "807/10000",
+  "a": "777/10000",
+  "eta": "807/10000",
+  "precision_bits": 192,
+  "prime_tail_start": 512,
+  "exponent_tail_start": 64,
+  "active_primes": 80,
+  "finite_peak_checks": 6111,
+  "pieces": [
+    {
+      "start": 0.0,
+      "stop": 0.3,
+      "width": 1e-05,
+      "cells": 30000,
+      "upper": "[104337.172266349342447783949023322519244438646960130897498 +/- 5.31e-52]",
+      "ceiling": 104338
+    },
+    {
+      "start": 0.3,
+      "stop": 5.0,
+      "width": 0.001,
+      "cells": 4700,
+      "upper": "[18.9281816525254446451783489251061070399727064808434625415 +/- 4.91e-56]",
+      "ceiling": 19
+    },
+    {
+      "start": 5.0,
+      "stop": 100.0,
+      "width": 0.01,
+      "cells": 9500,
+      "upper": "[28.8584821335717948991269073186283105629435600205182596979 +/- 4.51e-56]",
+      "ceiling": 29
+    },
+    {
+      "start": 100.0,
+      "stop": 6400.0,
+      "width": 0.04,
+      "cells": 157500,
+      "upper": "[39.753071611898919672009188485544573276298141477440521186 +/- 6.68e-55]",
+      "ceiling": 40
+    }
+  ],
+  "finite_integer_sum": 104426,
+  "one_sided_frequency_tail_upper": "[3.087149922755400226608195299697402691664258779161950654e-11 +/- 8.61e-66]",
+  "one_sided_frequency_tail_upper_rational": "1/1000000",
+  "joint_peak_upper": "[979816.508840925147795799331010972726199458898945274731 +/- 4.12e-49]",
+  "K_D_upper": "[208852.000000000061742998455108004532163905993948053833285 +/- 1.98e-52]",
+  "K_D_integer_ceiling": 208853,
+  "fine": true,
+  "elapsed_seconds": 178.48505115509033,
+  "trust_basis": [
+    "Elementary half-line Fourier reduction",
+    "Correct IEEE basic operations and Arb execution"
+  ],
+  "limits": [
+    "Not a standalone graph theorem",
+    "Does not prove all-level arithmetic saturation"
+  ]
+}

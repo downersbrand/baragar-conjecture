@@ -1,0 +1,87 @@
+[
+  {
+    "id": "minus_R3_K48",
+    "dimensions": [
+      54,
+      46
+    ],
+    "H": [
+      3082,
+      3283,
+      3283,
+      3282,
+      3282
+    ],
+    "verified_moduli": 150,
+    "signed_equal": 5,
+    "fallback_primes": 0,
+    "schur_backend": "fused_int8_3x3",
+    "required_product_bits": 3450,
+    "reconstructed_integers_sha256": "38c646c0fd547144cf7992d6a20534904806ab8a4cb55001b69c1bfe161b4f5a",
+    "hardware": "NVIDIA GeForce RTX 5070",
+    "torch": "2.14.1+cu130",
+    "flint": "0.9.0",
+    "mode": "regenerated-atoms",
+    "atom_prime_fields": 14,
+    "full_product_sha256": "ec8bbf4f60cc6230c3fc1ff13d8c5900b6e89e2d5f51b9935dafb52af4105547",
+    "transcript_prime_and_five_scaled_u32_sha256": "e7e76b50f3319d5a41cc93de27730f9ec75e5dac92535d0baaa20d27803aa5a6",
+    "code_sha256": "76099390348d5c8839f5246bbd1df78a3d0187784db5b15bf49c930bc5420d3c",
+    "matrix_sha256": "377d9248ce34e8a838145875376f3848ab18897d82e555e7b2feaf99415e0387"
+  },
+  {
+    "id": "minus_R17_K102",
+    "dimensions": [
+      120,
+      100
+    ],
+    "H": [
+      17343,
+      17739,
+      17739,
+      17739,
+      17739
+    ],
+    "verified_moduli": 807,
+    "signed_equal": 5,
+    "fallback_primes": 0,
+    "schur_backend": "fused_int8_3x3",
+    "required_product_bits": 18561,
+    "reconstructed_integers_sha256": "e1c69ea79b3ec1cfb9aa355bd6fcce6405ce921f88290ae512845fce80a2dd9a",
+    "hardware": "NVIDIA GeForce RTX 5070",
+    "torch": "2.14.1+cu130",
+    "flint": "0.9.0",
+    "full_product_sha256": "da97e730e4b04c6909bfdd2e66399d482aa12757792308ea778b9d97fd1043e5",
+    "transcript_prime_and_five_scaled_u32_sha256": "ff3d5b9dac70f157a16b076200277681c2fb2c9e2b2b65b56dca1cee69a2d726",
+    "code_sha256": "76099390348d5c8839f5246bbd1df78a3d0187784db5b15bf49c930bc5420d3c",
+    "matrix_sha256": "1911a04fceed5cac36e1d05f2bde92bf1ee7a2e2d13478970178da448a5ced23"
+  },
+  {
+    "id": "minus_U151_K604",
+    "dimensions": [
+      750,
+      602
+    ],
+    "H": [
+      594233,
+      596653,
+      596653,
+      596654,
+      596654
+    ],
+    "verified_moduli": 27121,
+    "signed_equal": 5,
+    "fallback_primes": 0,
+    "schur_backend": "fused_int8_3x3",
+    "required_product_bits": 622758,
+    "reconstructed_integers_sha256": "ed8ee036e132b47bb2f203ad8ee0ca864bda453d2897310b14f1a7c64057b7ac",
+    "hardware": "NVIDIA GeForce RTX 5070",
+    "torch": "2.14.1+cu130",
+    "flint": "0.9.0",
+    "full_product_sha256": "32073c843fd9992270d97625512b8654d9418afc06b189b1c674f48ab489bb59",
+    "transcript_prime_and_five_scaled_u32_sha256": "d7ee3ddf2f7a3abffc036d07e60d4fcfd4f91796703a68f6065c4c1912378f5f",
+    "code_sha256": "76099390348d5c8839f5246bbd1df78a3d0187784db5b15bf49c930bc5420d3c",
+    "matrix_sha256": "b65918e3d8d173954a8b15d3c2695af774000eb0150ccd50f9b82f2513778ee6",
+    "mode": "full",
+    "source": "externally restored sealed BTCA2 data, K=604"
+  }
+]

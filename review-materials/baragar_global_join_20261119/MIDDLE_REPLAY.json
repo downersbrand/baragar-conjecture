@@ -1,0 +1,12 @@
+[
+  {
+    "checker": "verify_cover.py",
+    "sha256": "93729aaf56b434f40585d2abf49f3a75e113f99654f2309ddc724f7984320a93",
+    "stdout": "D2 28; U/R 258; omitted candidates 18 + 45; all composite"
+  },
+  {
+    "checker": "verify_counterexample_point.py",
+    "sha256": "e62522e3187f42445f882da0fdc5179d6e407e3d68e4fa8735c67d65850a3e21",
+    "stdout": "12 [10, 10] 10"
+  }
+]

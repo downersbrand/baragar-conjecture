@@ -1,0 +1,30 @@
+RUN lower/check_base.py
+PASS base_5_199.json 14891 bytes
+RUN middle/verify_cover.py
+D2 28; U/R 258; omitted candidates 18 + 45; all composite
+RUN middle/verify_counterexample_point.py
+12 [10, 10] 10
+RUN exact_cases.py
+PASS minus_R3_K48: 54x46 matrix from Phi, five signed determinants; 377d9248ce34e8a838145875376f3848ab18897d82e555e7b2feaf99415e0387
+PASS representative p=233: original selector rank=46; largest prime dividing gcd=89
+PASS minus_R5_K45: 52x43 matrix from Phi, five signed determinants; 86f74ef565a3c9f843b3ee6ff3caaf62abd750098fa56518a066557e61feba10
+PASS minus_R7_K42: 45x40 matrix from Phi, five signed determinants; b917546621691faab8078c497ee97ec56c1cbc3bffac8835be71e59e0592162d
+PASS minus_U11_K44: 50x42 matrix from Phi, five signed determinants; 87d9f157debd5f893d5a461e135d76a8721dd899aac129448034da5503a32712
+PASS minus_U13_K52: 60x50 matrix from Phi, five signed determinants; e15fc1e2c9cf4bb1fbaa29e96459bf1420f996defc6426bae1c33b8829d9d764
+PASS minus_U5_K20: 20x18 matrix from Phi, five signed determinants; 61f1721dc6f337a6669ab0d8cf27eb32d378ebcc40046d369c811a9e93c41d92
+PASS minus_U7_K28: 30x26 matrix from Phi, five signed determinants; 12f9ef35f3f19c6d4d16a2bc8ff7becc3ae11170f3cff05b44a2fac8f6cddee5
+PASS plus_R11_K44: 51x42 matrix from Phi, five signed determinants; 36abe5051330bdccaeafbcde4d720a62b837a90dc3741a7743d754b2499d31f1
+PASS plus_R13_K52: 61x50 matrix from Phi, five signed determinants; 1ee86e0e1e6be368046040d275ca8d15fd78c1941382798e8e6fc76cbec39c16
+PASS plus_R3_K24: 26x22 matrix from Phi, five signed determinants; 8ec1fbcb549acf3f7c8c60b0b7b0c4ef2286da0d18ffe7135a4cb6fae368f068
+PASS plus_R5_K20: 21x18 matrix from Phi, five signed determinants; 76cb063263b14194ce8a721cdd84098ebcb3b256f9dd9352d50bc1e92e370315
+PASS plus_R7_K28: 31x26 matrix from Phi, five signed determinants; 159b57f1baad51626731bbdb2c12f445dae505c90626ee83f94a843e8f0ab68b
+PASS plus_U11_K22: 25x20 matrix from Phi, five signed determinants; f28fd14b72ffd57297b82843d6eba00ed5d39fad92634f31289f28d69b52a3bf
+PASS plus_U13_K26: 30x24 matrix from Phi, five signed determinants; 619db841764802bb28b6f391eb2aff4eaa01c59eb0270ee9507481315441dc95
+PASS plus_U17_K34: 40x32 matrix from Phi, five signed determinants; 39c5672cc87c2b84c521b171af159caa10ebcf957a9d81f8be260f09ffe8a1c4
+PASS plus_U19_K38: 45x36 matrix from Phi, five signed determinants; 733052bfeb87f4d9c9096560d664d45f39d7c0e12da7af7d198c860694daeabe
+PASS plus_U23_K46: 55x44 matrix from Phi, five signed determinants; 718361402f42cbfc04aa6d8ecd9395c1e203b653bae33bab77f9a388d0ee0b04
+PASS plus_U5_K10: 10x8 matrix from Phi, five signed determinants; a2b8ac385460847deae06a1237f11eeb5625bd611df2efd66f0051d409b02efa
+PASS plus_U7_K14: 15x12 matrix from Phi, five signed determinants; 2ef00604b3c1a54674da5b5d85bb7ed85eb2ebb1ce96fca956513f33cc29b977
+PASS 19 exact types, 95 signed determinants recomputed from definitions
+PASS negative controls: missing worklist and altered signed determinant rejected
+PASS compact replay; not a full-interval determinant replay or an unconditional Lean proof

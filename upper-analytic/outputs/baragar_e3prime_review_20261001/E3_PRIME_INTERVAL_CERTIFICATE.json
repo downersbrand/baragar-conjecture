@@ -1,0 +1,95 @@
+{
+  "status": "OUTWARD_INTERVAL_E3_PRIME",
+  "claim": "M_x(p-1)+M_x(p+1) <= K x^(3/50) (p+1)^(11/125)",
+  "domain": "Odd integers p>=3 and 0<x<p-1",
+  "a": "3/50",
+  "eta": "11/125",
+  "m": "1/200",
+  "h": "1/800",
+  "precision_bits": 192,
+  "prime_tail_start": 512,
+  "finite_primes": 97,
+  "maximum_exponent_cutoff": 53,
+  "pieces": [
+    {
+      "start": 0,
+      "stop": 0.3,
+      "width": 1e-05,
+      "grid": 600,
+      "cells": 30000,
+      "upper": "[6789.557326375244241479118997867160699284201715722401186 +/- 3.51e-52]",
+      "integer_upper": 6790
+    },
+    {
+      "start": 0.3,
+      "stop": 0.5,
+      "width": 0.001,
+      "grid": 0,
+      "cells": 200,
+      "upper": "[4.43578144591355213682912070859157049829380012024073303880 +/- 5.55e-57]",
+      "integer_upper": 5
+    },
+    {
+      "start": 0.5,
+      "stop": 5,
+      "width": 0.0001,
+      "grid": 0,
+      "cells": 45000,
+      "upper": "[60.333529348039901611852320862499336841190405918265194592 +/- 5.65e-55]",
+      "integer_upper": 61
+    },
+    {
+      "start": 5,
+      "stop": 1233.8,
+      "width": 0.004,
+      "grid": 0,
+      "cells": 307200,
+      "upper": "[278.09569278689770381451510884408766958960829585112078343 +/- 6.35e-54]",
+      "integer_upper": 279
+    },
+    {
+      "start": 1233.8,
+      "stop": 6400,
+      "width": 0.04,
+      "grid": 0,
+      "cells": 129155,
+      "upper": "[8.8249130317395317207784167523133967711281307969688536343 +/- 8.72e-56]",
+      "integer_upper": 9
+    }
+  ],
+  "frequency_tail": "[8.44274185359944240397665062823895924781430161581244734e-11 +/- 4.29e-65]",
+  "class_tail": "1.71700829053264558687885710241971537470817565917968750000",
+  "K_upper": "[14284.211494266371361950138776019804594356117651662129475 +/- 8.16e-52]",
+  "certified_integer_K": 14285,
+  "certifies_14293": true,
+  "source_sha256": "9264d516b87223ebac2ac2734285a32a132bc2650836fa2c9c8ca74d55ea5018",
+  "wrapper_sha256": "316dde8729912cfe9c4c8cec3623c5c9b12fda55b148488430a2087935b62898",
+  "replacements": [
+    [
+      "t, eta, m, h = F(233,2500), F(17,250), F(1,200), F(1,800)",
+      "t, eta, m, h = F(3,50), F(11,125), F(1,200), F(1,800)"
+    ],
+    [
+      "assert arb(641)**(-ae)*(1+arb(641)**(-at)) < 1",
+      "assert arb(512)**(-ae)*(1+arb(512)**(-at)) < 1"
+    ],
+    [
+      "primes = primes_to(631)",
+      "primes = primes_to(511)"
+    ]
+  ],
+  "fine": true,
+  "trust_base": "Analytic class decomposition and coupled Euler bound; Arb and outward IEEE basic operations",
+  "not_proved": [
+    "K2",
+    "All middle primes",
+    "Uniform saturation",
+    "External peer review"
+  ],
+  "seconds": null,
+  "witness_status": "Assembled from five completed outward interval pieces, with independent late-tail replay; tails and bookkeeping recomputed by the retained wrapper kernel.",
+  "total_cells": 511555,
+  "coarse_integer_piece_sum": 7144,
+  "coarse_rational_upper": "[14289.7500000020000000000000000000000000000000000000000000 +/- 2.86e-54]",
+  "coarse_certified_integer_K": 14290
+}
